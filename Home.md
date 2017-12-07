@@ -19,7 +19,8 @@ SOREL Quentin
 
   * Rédaction de l'article partiel expliquant le projet 
 
-### Novembre 2017
+### Decembre 2017
+   
 
 Welcome to the dataviz_melbournCity wiki!
 
