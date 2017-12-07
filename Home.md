@@ -37,6 +37,12 @@ SOREL Quentin
  * Recherche des données météo
  * Finalisation du sujet: 
       
+### indications du projet
+
+* Commencer par recuperer chaque 2 mois des données météo sur une annee
+* ne pas faire la navigation par heure ,par journee calculer la somme des personnes .
+* cartogramme ....???
+* commencer comme ca puis etendre
    
 
 Welcome to the dataviz_melbournCity wiki!
