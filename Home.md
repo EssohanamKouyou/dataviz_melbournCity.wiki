@@ -13,8 +13,10 @@ SOREL Quentin
      - Selection des données enregistrées avec des capteurs a melbourn city
      - Sujet: amélioration de la visualisation existante en ajoutant des données météo, des evenements et une 
      visualisation a base de cercles montrant la difference du nombre de personnes sur un lieu 
-  * Premieres esquisses de visualisation
-   ![esquisse 1](https://github.com/EssohanamKouyou/dataviz_melbournCity/dataviz_1.png)
+  * Premieres esquisses de visualisation:
+
+   ![esquisse 1](https://github.com/EssohanamKouyou/dataviz_melbournCity/blob/master/dataviz_1.png)
+
   * Rédaction de l'article partiel expliquant le projet 
 
 ######## Novembre 2017
