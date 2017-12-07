@@ -42,7 +42,8 @@ SOREL Quentin
 * Commencer par recuperer chaque 2 mois des données météo sur une annee
 * ne pas faire la navigation par heure ,par journee calculer la somme des personnes .
 * cartogramme ....???
-* commencer comme ca puis etendre
+* commencer comme ça puis étendre
+* possibilité de faire un prétraitement des données en langage voulu.
    
 
 Welcome to the dataviz_melbournCity wiki!
