@@ -14,7 +14,7 @@ SOREL Quentin
      - Sujet: amélioration de la visualisation existante en ajoutant des données météo, des evenements et une 
      visualisation a base de cercles montrant la difference du nombre de personnes sur un lieu 
   *Premieres esquisses de visualisation
-   
+   ![esquisse 1](dataviz_1)
   * Rédaction de l'article partiel expliquant le projet 
 ######## Novembre 2017
 
