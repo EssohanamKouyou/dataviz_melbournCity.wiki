@@ -29,11 +29,12 @@ SOREL Quentin
     - ajouter un gradient de couleur sur vos points en fonction de l'état de la station : si la densité diminue fortement, 
        légèrement, ..., augmente fortement).
  * Suggestions retenues
-     - Réduction de la partie météo par rapport à la map
-     - 
+     - réduction de la partie météo par rapport à la map
+     - remplacer l'onglet data par un slider, permettant de sélectionner une tranche temporelle.
  * Suggestions non retenues
      - Ajout du gradient de couleur (les enregistrements étant faits a des endroits précis(position des capteurs)
-      Il n'est pas très utile d'utiliser cette option, de plus les cercles montrent déja la densité de la station) 
+      Il n'est pas très utile d'utiliser cette option, de plus les cercles montrent déjà la densité de la station) 
+ * Recherche des données météo
  * Finalisation du sujet: 
       
    
