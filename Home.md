@@ -19,7 +19,23 @@ SOREL Quentin
 
   * Rédaction de l'article partiel expliquant le projet 
 
-### Decembre 2017
+### Décembre 2017
+ * Retour sur les peer review
+    - réduire la proportion de la fenêtre météo par rapport à la map
+    - permettre à l'utilisateur de naviguer de station en station de manière interactive (clique de souris sur la map)
+    - remplacer l'onglet data par un slider, permettant de sélectionner une tranche temporelle. 
+    - ajouter une visualisation des flux
+    - intégrer les événements mondains
+    - ajouter un gradient de couleur sur vos points en fonction de l'état de la station : si la densité diminue fortement, 
+       légèrement, ..., augmente fortement).
+ * Suggestions retenues
+     - Réduction de la partie météo par rapport à la map
+     - 
+ * Suggestions non retenues
+     - Ajout du gradient de couleur (les enregistrements étant faits a des endroits précis(position des capteurs)
+      Il n'est pas très utile d'utiliser cette option, de plus les cercles montrent déja la densité de la station) 
+ * Finalisation du sujet: 
+      
    
 
 Welcome to the dataviz_melbournCity wiki!
