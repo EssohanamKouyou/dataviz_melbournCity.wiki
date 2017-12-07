@@ -3,8 +3,8 @@ KOUYOU Essohanam
 SOREL Quentin
 
 # Cahier d'avancement du projet de data vizualisation
-### Différentes étapes du projet
-######## Novembre 2017
+## Différentes étapes du projet
+### Novembre 2017
  * Constitution du groupe
   * Recherche de sujet et de données
       - Selection des données taxi de new york city 
@@ -19,7 +19,7 @@ SOREL Quentin
 
   * Rédaction de l'article partiel expliquant le projet 
 
-######## Novembre 2017
+### Novembre 2017
 
 Welcome to the dataviz_melbournCity wiki!
 
