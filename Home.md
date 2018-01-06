@@ -45,6 +45,7 @@ SOREL Quentin
 * commencer comme ça puis étendre
 * possibilité de faire un prétraitement des données en langage voulu.
    
+https://gist.github.com/qsorel/24cc5bb4ec6e921eea43075f70e686a8
 
 Welcome to the dataviz_melbournCity wiki!
 
