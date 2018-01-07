@@ -44,7 +44,29 @@ SOREL Quentin
 * cartogramme ....???
 * commencer comme ça puis étendre
 * possibilité de faire un prétraitement des données en langage voulu.
-   
+
+On a  choisi de representer la densité de personnes présentes avec des cercles afin de bien voire les differences en fonction des lieux
+
+* Création de la Map
+On est parti avec l'idée de base de faire une map sous forme de cartogramme. On s'est documenté sur le sujet puis on a fini par abandonner cette idée car la forme "un peu gonflée " du cartogramme ne permet de bien visualiser les personnes présentes au niveau des capteurs. En effet les cercles tendent à se superposer ce qui créé une visualisation difficile.
+
+La seconde principale étape a été l'utilisation d'une map de google que l'on a récupéré sur un site nommé snazzymaps (voire https://snazzymaps.com) .
+
+* Création des cercles de densité
+     Nous avons opté de pour une génération des cercles sur la map avec la fonctionnalité Marker / Overlay. Cependant on s'est retrouvé confrontés à certaines difficultés comme eviter la regénération de la map à la création des cercles de densité à une heure précise (ça a été dur de faire en sorte que quandon clique sur une heure précise la carte se recrée)
+
+
+### Décembre 2017
+
+* Création de la page githubPages et intégration du code qui jusqu'à présent était fait sur blockBuilder
+* Finalisation de l'article
+* Ajout des esquisses 
+
+
+
+
+
+
 https://gist.github.com/qsorel/24cc5bb4ec6e921eea43075f70e686a8
 
 Welcome to the dataviz_melbournCity wiki!
