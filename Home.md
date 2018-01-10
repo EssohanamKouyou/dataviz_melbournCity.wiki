@@ -57,7 +57,10 @@ La seconde principale étape a été l'utilisation d'une map de google que l'on 
 * Récuperation des icones representants météo
 * Mise en forme du site
 * Finalisation de l'article
-* Ajout des sketches deign
+* Ajout des sketches design
+
+
+
   ![esquisse 2](https://github.com/EssohanamKouyou/dataviz_melbournCity/blob/master/sketch2.JPG)
  
 
