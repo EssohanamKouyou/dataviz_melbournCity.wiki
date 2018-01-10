@@ -36,15 +36,9 @@ SOREL Quentin
       Il n'est pas très utile d'utiliser cette option, de plus les cercles montrent déjà la densité de la station) 
  * Recherche des données météo
  * Finalisation du sujet: 
-      
-### indications du projet
-
-* Commencer par recuperer chaque 2 mois des données météo sur une annee
-* ne pas faire la navigation par heure ,par journee calculer la somme des personnes .
-* cartogramme ....???
-* commencer comme ça puis étendre
-* possibilité de faire un prétraitement des données en langage voulu.
-
+  
+### Réalisation     
+ 
 On a  choisi de representer la densité de personnes présentes avec des cercles afin de bien voire les differences en fonction des lieux
 
 * Création de la Map
@@ -55,19 +49,15 @@ La seconde principale étape a été l'utilisation d'une map de google que l'on 
 * Création des cercles de densité
      Nous avons opté de pour une génération des cercles sur la map avec la fonctionnalité Marker / Overlay. Cependant on s'est retrouvé confrontés à certaines difficultés comme eviter la regénération de la map à la création des cercles de densité à une heure précise (ça a été dur de faire en sorte que quandon clique sur une heure précise la carte se recrée)
 
+* Récuperation des données météo par scrapping depuis le site https://www.wunderground.com
 
-### Décembre 2017
+### janvier 2017
 
 * Création de la page githubPages et intégration du code qui jusqu'à présent était fait sur blockBuilder
+*Récuperation des icones representants météo
+*Mise en forme du site
 * Finalisation de l'article
-* Ajout des esquisses 
-
-
-
-
-
-
-https://gist.github.com/qsorel/24cc5bb4ec6e921eea43075f70e686a8
-
-Welcome to the dataviz_melbournCity wiki!
+* Ajout des sketches deign
+  ![esquisse 2](https://github.com/EssohanamKouyou/dataviz_melbournCity/blob/master/dataviz_1.png)
+ 
 
