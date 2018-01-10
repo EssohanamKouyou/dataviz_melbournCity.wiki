@@ -54,8 +54,8 @@ La seconde principale étape a été l'utilisation d'une map de google que l'on 
 ### janvier 2017
 
 * Création de la page githubPages et intégration du code qui jusqu'à présent était fait sur blockBuilder
-*Récuperation des icones representants météo
-*Mise en forme du site
+* Récuperation des icones representants météo
+* Mise en forme du site
 * Finalisation de l'article
 * Ajout des sketches deign
   ![esquisse 2](https://github.com/EssohanamKouyou/dataviz_melbournCity/blob/master/sketch.JPG)
