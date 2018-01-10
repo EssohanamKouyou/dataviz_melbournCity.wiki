@@ -58,6 +58,6 @@ La seconde principale étape a été l'utilisation d'une map de google que l'on 
 * Mise en forme du site
 * Finalisation de l'article
 * Ajout des sketches deign
-  ![esquisse 2](https://github.com/EssohanamKouyou/dataviz_melbournCity/blob/master/sketch.JPG)
+  ![esquisse 2](https://github.com/EssohanamKouyou/dataviz_melbournCity/blob/master/sketch2.JPG)
  
 
